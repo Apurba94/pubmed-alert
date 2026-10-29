@@ -2,6 +2,7 @@ import io
 import os
 import tempfile
 import unittest
+import unittest.mock
 import urllib.parse
 from contextlib import redirect_stdout
 
@@ -76,8 +77,6 @@ class AlertTests(unittest.TestCase):
                 with redirect_stdout(io.StringIO()), unittest.mock.patch("sys.stderr", io.StringIO()):
                     main(["-q", "noequals"], client=PubMedClient(get_json=FakeAPI([])))
 
-
-import unittest.mock  # noqa: E402
 
 if __name__ == "__main__":
     unittest.main()

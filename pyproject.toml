@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pubmed-alert"
+version = "0.1.0"
+description = "Run saved PubMed E-utilities queries and report PMIDs that are new since the last run."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "JANIN A APURBA", email = "japurba97@gmail.com"}]
+keywords = ["research", "automation", "reproducibility", "academic"]
+dependencies = []
+
+[project.scripts]
+pubmed-alert = "pubmed_alert.cli:main"
+
+[tool.setuptools]
+packages = ["pubmed_alert"]

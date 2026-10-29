@@ -1,0 +1,7 @@
+{
+  "email": "you@example.org",
+  "queries": {
+    "crispr-delivery": "CRISPR[tiab] AND (nanoparticle*[tiab] OR AAV[tiab]) AND delivery[tiab]",
+    "long-covid-cognition": "\"post-acute COVID-19 syndrome\"[MeSH] AND cognition[tiab]"
+  }
+}
